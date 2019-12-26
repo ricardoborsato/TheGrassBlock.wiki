@@ -10,7 +10,7 @@ Usually located inside the `< head >` (brain) TAG.
 This option is available inside the file named as `index.html` in the main directory.
 
     <!-- 🪐 - Website Title - 🪐 -->
-    <!---------------------------------------------------------------------->                             
+    <!---------------------------------------------------------------------->
     <title>TheGrassBlock Server</title>
     <!---------------------------------------------------------------------->
     <!-- 🪐 - Website Title - 🪐 -->    
