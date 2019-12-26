@@ -1,3 +1,5 @@
+![](https://i.imgur.com/60KCjp8.png)
+
 This page should help you on how you can change the Template settings into your Website:
 
 ## Changing the Website's Icon
