@@ -8,6 +8,7 @@ If you'd like to change it, you can do on here
 You just need to change the " `href=` " directory to your wished image. You can also use direct image links, but make sure
 to use a " .ico " extension.                                     
 Usually located inside the `< head >` (brain) TAG.
+This option is inside the file named as `index.html` in the main directory.
 
     <!-- 🪐 - FavIcon - 🪐 -->
     <!---------------------------------------------------------------------->
