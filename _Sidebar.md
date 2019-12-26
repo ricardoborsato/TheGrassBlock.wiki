@@ -1,5 +1,5 @@
-> [Home](https://github.com/ricardoborsato/TheGrassBlock/wiki)
+ [Home](https://github.com/ricardoborsato/TheGrassBlock/wiki)
 
-> [Template](https://github.com/ricardoborsato/TheGrassBlock/wiki/Template)
-> * [Website Icon](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Icon)
-> * [Website Title](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Title)
+ [Template](https://github.com/ricardoborsato/TheGrassBlock/wiki/Template)
+ * [Website Icon](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Icon)
+ * [Website Title](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Title)
