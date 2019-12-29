@@ -43,3 +43,10 @@ you can put inside the `class=" here "` the class `fa-PX` so the icon size would
 
 E.g.:
 `class="fas fa-memory fa-5x"` -> Here I'm using 5x the icon size. On the example above, 4x the icon size, and so on.
+
+---
+
+#### Remove Main Features Completely
+
+If you're looking to completely remove the Main Feature section, just remove both " section " tags from the HTML file.
+Remove from the `<section>` where the section starts to the `</section>` where the section ends.
