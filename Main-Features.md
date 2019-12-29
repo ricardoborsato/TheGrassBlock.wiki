@@ -8,7 +8,7 @@
 #### Main Features Title:
 
 Inside the main `index.html` file you can notice both notes. "-- Main Features Title --" and "-- Main Features --".
-On the MainFeaturesTile you can change the tile and the little text below it.
+On the MainFeaturesTitle you can change the tile and the little text below it.
 
 By default:
 
@@ -37,7 +37,9 @@ By default, there're 3 main features on the Template, but you can add/remove/edi
 #### Note for the " i " TAG.
 If you'd like to change that image icon I would personally suggest you use font-awesome.
 You can access https://fontawesome.com, search for an icon, click on it and then click to "use".
+
 An " i " tag will be generated. Just copy it and change on the DIV.
 you can put inside the `class=" here "` the class `fa-PX` so the icon size would be different.
+
 E.g.:
 `class="fas fa-memory fa-5x"` -> Here I'm using 5x the icon size. On the example above, 4x the icon size, and so on.
