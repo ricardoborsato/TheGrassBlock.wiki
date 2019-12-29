@@ -4,7 +4,8 @@
 ![](https://i.imgur.com/R2kPfAY.png)
 
 
-#### How to Change/Add/Remove:
+### How to Change/Add/Remove:
+#### Main Features Title:
 
 Inside the main `index.html` file you can notice both notes. "-- Main Features Title --" and "-- Main Features --".
 On the MainFeaturesTile you can change the tile and the little text below it.
