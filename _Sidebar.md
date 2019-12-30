@@ -4,5 +4,5 @@
 
  * [Website Icon](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Icon)
  * [Website Title](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Title)
- * [ServerStatus](https://github.com/ricardoborsato/TheGrassBlock/wiki/Server-Status)
+ * [Server Status](https://github.com/ricardoborsato/TheGrassBlock/wiki/Server-Status)
  * [Main Features](https://github.com/ricardoborsato/TheGrassBlock/wiki/Main-Features)
