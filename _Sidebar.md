@@ -8,3 +8,4 @@
  * [Main Features](https://github.com/ricardoborsato/TheGrassBlock/wiki/Main-Features)
  * [Logo And Name](https://github.com/ricardoborsato/TheGrassBlock/wiki/Logo-And-Name)
  * [Header Carousel Images](https://github.com/ricardoborsato/TheGrassBlock/wiki/Header-Carousel-Images)
+ * [News](https://github.com/ricardoborsato/TheGrassBlock/wiki/News)
