@@ -10,3 +10,4 @@
  * [Logo And Name](https://github.com/ricardoborsato/TheGrassBlock/wiki/Logo-And-Name)
  * [Header Carousel Images](https://github.com/ricardoborsato/TheGrassBlock/wiki/Header-Carousel-Images)
  * [News](https://github.com/ricardoborsato/TheGrassBlock/wiki/News)
+ * [Footer](https://github.com/ricardoborsato/TheGrassBlock/wiki/Footer)
