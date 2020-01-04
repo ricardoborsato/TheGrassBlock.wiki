@@ -6,6 +6,7 @@
  * [Website Title](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Title)
  * [Website Description](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Description)
  * [News](https://github.com/ricardoborsato/TheGrassBlock/wiki/News)
+ * [NavigationBar Theme](https://github.com/ricardoborsato/TheGrassBlock/wiki/NavigationBar-Theme)
  * [Color Theme](https://github.com/ricardoborsato/TheGrassBlock/wiki/Color-Theme)
  * [Server Status](https://github.com/ricardoborsato/TheGrassBlock/wiki/Server-Status)
  * [Main Features](https://github.com/ricardoborsato/TheGrassBlock/wiki/Main-Features)
