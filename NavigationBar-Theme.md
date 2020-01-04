@@ -8,7 +8,7 @@
 ![](https://i.imgur.com/DVEIqlG.png)
 
 ### How to change it?
- Open your `index.html` with an edition and find the option for the "`< nav >`" (Navigation) classes.
+ Open your `index.html` with an editor and find the option for the "`< nav >`" (Navigation) classes.
 It can be easily found here: (below the "`< body >`" tag.
 
 ![](https://i.imgur.com/BXg4G4Z.png)
