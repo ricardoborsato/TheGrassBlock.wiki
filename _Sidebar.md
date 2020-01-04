@@ -1,11 +1,12 @@
  [Home](https://github.com/ricardoborsato/TheGrassBlock/wiki)
 
-**How to Edit:**
+**How to:**
 
  * [Website Icon](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Icon)
  * [Website Title](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Title)
  * [Website Description](https://github.com/ricardoborsato/TheGrassBlock/wiki/Website-Description)
  * [News](https://github.com/ricardoborsato/TheGrassBlock/wiki/News)
+ * [News-Slide-Show](https://github.com/ricardoborsato/TheGrassBlock/wiki/News-Slide)
  * [NavigationBar Theme](https://github.com/ricardoborsato/TheGrassBlock/wiki/NavigationBar-Theme)
  * [Color Theme](https://github.com/ricardoborsato/TheGrassBlock/wiki/Color-Theme)
  * [Server Status](https://github.com/ricardoborsato/TheGrassBlock/wiki/Server-Status)
