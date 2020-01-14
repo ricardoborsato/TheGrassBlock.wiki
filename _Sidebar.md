@@ -14,4 +14,5 @@
  * [Dynmap](https://github.com/ricardoborsato/TheGrassBlock/wiki/Dynmap)
  * [Logo And Name](https://github.com/ricardoborsato/TheGrassBlock/wiki/Logo-And-Name)
  * [Header Carousel Images](https://github.com/ricardoborsato/TheGrassBlock/wiki/Header-Carousel-Images)
+ * [Staff Cards](https://github.com/ricardoborsato/TheGrassBlock/wiki/Staff-Cards)
  * [Footer](https://github.com/ricardoborsato/TheGrassBlock/wiki/Footer)
